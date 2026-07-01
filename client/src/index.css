@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: #0e0b08;
+  color: #f5ede0;
+}
+
+body {
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #171310;
+}
+::-webkit-scrollbar-thumb {
+  background: #3d3529;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b5f52;
+}
+
+/* Warm grain overlay on body */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+.font-serif {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Gold shimmer text */
+.gold-text {
+  background: linear-gradient(90deg, #e8a83c 0%, #f5d07a 45%, #c98a20 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Warm card */
+.warm-card {
+  background: #1d1815;
+  border: 1px solid #2e2820;
+}
+
+/* Accent border card */
+.accent-card {
+  background: #1d1815;
+  border: 1px solid #3d3529;
+  border-left: 3px solid #e8a83c;
+}
+
+/* Label style */
+.field-label {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9d8d7c;
+}
+
+/* Input underline style */
+.input-underline {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #3d3529;
+  border-radius: 0;
+  color: #f5ede0;
+  font-size: 0.9rem;
+  padding: 0.5rem 0;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input-underline::placeholder {
+  color: #6b5f52;
+}
+
+.input-underline:focus {
+  border-bottom-color: #e8a83c;
+}
+
+.input-underline option {
+  background: #231f1a;
+  color: #f5ede0;
+}
+
+/* Divider */
+.warm-divider {
+  border: none;
+  border-top: 1px solid #2e2820;
+}
+
+/* Week number decorative */
+.week-num {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #2e2820;
+  position: absolute;
+  right: 1.25rem;
+  top: 0.5rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Tag pill */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.625rem;
+  border-radius: 4px;
+  border: 1px solid;
+}
+
+.tag-gold {
+  background: rgba(232, 168, 60, 0.1);
+  border-color: rgba(232, 168, 60, 0.3);
+  color: #e8a83c;
+}
+
+.tag-ember {
+  background: rgba(212, 105, 74, 0.1);
+  border-color: rgba(212, 105, 74, 0.3);
+  color: #d4694a;
+}
+
+.tag-sage {
+  background: rgba(106, 180, 154, 0.1);
+  border-color: rgba(106, 180, 154, 0.3);
+  color: #6ab49a;
+}
+
+.tag-muted {
+  background: rgba(61, 53, 41, 0.5);
+  border-color: #3d3529;
+  color: #9d8d7c;
+}
+
+/* Prose content */
+.prose-warm p {
+  line-height: 1.65;
+  color: #c8b89a;
+  margin-bottom: 0.5rem;
+}

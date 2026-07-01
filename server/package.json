@@ -1,0 +1,18 @@
+{
+  "name": "pathforge-ai-server",
+  "version": "1.0.0",
+  "description": "PathForge AI - Dynamic Syllabus Generator backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.52.0"
+  }
+}
